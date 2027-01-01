@@ -2,7 +2,7 @@
 
 A bilingual (Marathi and English) 3D historical adventure set in the Sahyadri hills of Maharashtra and inspired by the life of Chhatrapati Shivaji Maharaj. It runs in the browser and is built with HTML, CSS, JavaScript and Three.js / WebGL.
 
-**Play now:** https://swarajya-game.vercel.app
+**Play now:** https://swarajya-game-seven.vercel.app
 
 ## Features
 
