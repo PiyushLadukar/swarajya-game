@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="mr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>स्वराज्य · SWARAJYA</title><meta name="author" content="Piyush Rajendra Ladukar"><meta name="theme-color" content="#16110d">
+<link rel="preload" href="rajmudra.webp" as="image"><link rel="preload" href="royal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="flag.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="world"></canvas>
+<main id="home">
+<div id="sparks"></div>
+<div id="brand"><div class="crest"><i></i><img src="flag.svg" alt=""><i></i></div>
+<h1>स्वराज्य</h1><div class="sub"><i></i>SWARAJYA<i></i></div></div>
+<nav id="choices"></nav>
+<section id="activities"><button id="convoy" data-act="relay"></button><button id="battle" data-act="battles"></button><button id="featured" data-act="range"></button></section><div id="quick"></div><footer><div id="keys"></div><button id="creator" data-act="about" aria-haspopup="dialog"></button><div id="lang"></div></footer>
+</main>
+<div id="hud" hidden>
+<button id="bearing" hidden data-act="orient"><i></i><span id="bearingText"></span></button><section id="rangeHUD"><div id="tally"></div><div id="reticle"></div><div id="impact"></div><div id="instruction"></div></section><section id="objective"></section><div id="options"></div><div id="mark"><b></b><span></span></div>
+<button id="radar" data-act="map"><canvas width="300" height="300"></canvas></button><button id="trial" data-act="trial" hidden></button><div id="hp"></div><div id="hints"></div><button id="use"></button><div id="toast"></div><div id="duel"></div><div id="hurt"></div><div id="touch"></div>
+</div>
+<div id="veil" hidden></div><audio id="song" preload="none" loop src="score.mp3"></audio>
+<script type="module" src="app.js"></script></body></html>

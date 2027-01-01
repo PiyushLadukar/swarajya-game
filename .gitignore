@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Tooling and local settings
+.vercel/
+.claude/
+.openai/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated source archive (private, never deployed)
+Swarajya-source.zip
+dist/Swarajya-source.zip

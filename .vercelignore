@@ -1,0 +1,14 @@
+# Only the static game in dist/ is deployed. Keep private and tooling files out of uploads.
+.git
+.claude
+.openai
+.vscode
+.env
+.env.*
+node_modules
+*.log
+*.zip
+dist/Swarajya-source.zip
+package-source.py
+test.mjs
+smoke.mjs

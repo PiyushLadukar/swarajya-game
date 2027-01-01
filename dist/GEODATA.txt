@@ -1,0 +1,45 @@
+स्वराज्य  |  Maharashtra map and game layouts
+
+The statewide view uses modern boundaries as a geographic reference for a historical game. The borders do not describe the political territory of Swarajya. Distances follow great circles between coordinates. They exclude road bends, passes, ferry crossings and changes in altitude. Walking uses a local projection centred at 19° N, 77° E. Historical missions and the original Free Roam use separate compressed maps.
+
+BOUNDARIES AND PLACES
+
+The 36 district outlines are adapted from geoBoundaries gbOpen, IND ADM2 (2021), IND-ADM2-76128533. Original data from Pathways Data Pvt. Ltd. and lgdirectory.gov.in. Credit to Runfola et al. (2020), geoBoundaries.
+https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/
+https://www.geoboundaries.org/
+
+The Maharashtra subset has rounded coordinates and updated place names in Marathi and English. The adapted boundary database is available in districts.js, which is served with the game, under the Open Database License 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Town positions are adapted from GeoNames cities15000, with local corrections for Mumbai and Bandra. Towns are travel destinations representing each district. Some names refer to present-day cities.
+https://www.geonames.org/
+https://download.geonames.org/export/dump/cities15000.zip
+Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+RELIEF
+
+Elevation grid adapted from Mapzen Terrain Tiles on AWS, Terrarium, zoom 8. Sources include SRTM (NASA/USGS), GMTED2010 and ETOPO1. Resampled at 600 m intervals with elevations quantized in steps of 6 m. The game adds smaller hills, builds plateaus and places scenery procedurally. Towns and countryside are illustrative. Use the map for play only.
+https://www.mapzen.com/blog/terrain-tile-service/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+FORTS
+
+The first eleven records in geography.js use location points from UNESCO World Heritage Centre, Maratha Military Landscapes of India. The hectare value shown beside a location refers to the inscribed property, which may include surrounding land. It excludes the UNESCO buffer zone. The game uses these areas to vary the size of the grounds. The playable plans compress and interpret fort features. They are not surveyed footprints, and the other ten fort positions are approximate.
+https://whc.unesco.org/en/list/1739/maps/
+
+Maharashtra Tourism references for the gateways, granaries, spurs, ramparts and island defences
+https://maharashtratourism.gov.in/fort/shivneri/
+https://maharashtratourism.gov.in/fort/rajgad/
+https://maharashtratourism.gov.in/fort/panhala/
+https://maharashtratourism.gov.in/fort/lohagad/
+https://maharashtratourism.gov.in/fort/sindhudurg/
+
+VILLAGES AND SMALL SETTLEMENTS
+
+The 110 extra destinations are selected populated places from the GeoNames India gazetteer under CC BY 4.0. Each record in villages.js includes its GeoNames identifier. Marathi labels include transliterations. The Villages filter includes towns and present-day neighbourhoods alongside villages. The buildings, crops, people and roads in the scenes are illustrative.
+https://download.geonames.org/export/dump/IN.zip
+https://www.geonames.org/
+https://creativecommons.org/licenses/by/4.0/
+
+The Missing Convoy is original historical fiction. Its characters, events and choices are invented. Routes in walks.js follow the playable reconstructions. The distances on the map refer to geographic points.
